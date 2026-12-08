@@ -1,16 +1,21 @@
-# React + Vite
+﻿# Stackform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Stackform es un proyecto de e-commerce orientado a la venta de productos digitales, sistemas de gestión y automatizaciones para profesionales y empresas.
 
-Currently, two official plugins are available:
+El proyecto forma parte de la carrera de Desarrollo Full Stack de Coderhouse.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tecnologías
 
-## React Compiler
+- React 19
+- JavaScript
+- Vite
+- ESLint
+- Git
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Instalación y ejecución
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clonar el repositorio.
+2. Abrir la carpeta del proyecto en la terminal.
+3. Ejecutar `npm install`.
+4. Ejecutar `npm run dev`.
+5. Abrir la dirección local que indique la terminal.
